@@ -1,0 +1,28 @@
+{
+  "name": "claude-profile-dir",
+  "displayName": "Claude Profile Config Dir",
+  "description": "Set CLAUDE_CONFIG_DIR per VS Code profile",
+  "publisher": "local",
+  "version": "0.0.1",
+  "private": true,
+  "engines": { "vscode": "^1.90.0" },
+  "main": "./extension.js",
+  "extensionKind": ["workspace"],
+  "activationEvents": ["*"],
+  "contributes": {
+    "configuration": {
+      "title": "Claude Profile Config Dir",
+      "properties": {
+        "claudeProfile.configDir": {
+          "type": "string",
+          "default": "",
+          "scope": "window",
+          "description": "CLAUDE_CONFIG_DIR for this profile, e.g. ~/.claude-work. Reload the window after changing it."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce@2 package --allow-missing-repository --skip-license"
+  }
+}
