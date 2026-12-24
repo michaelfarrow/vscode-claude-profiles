@@ -13,3 +13,8 @@ Sets `CLAUDE_CONFIG_DIR` from each VS Code profile's settings, including in WSL.
 
 VS Code does not guarantee this extension starts before Claude Code. Check that
 each profile shows the expected account and session history.
+
+## Release
+
+Bump `version` in `package.json`, commit, then push a matching tag such as
+`v0.0.2`. CI builds the `.vsix` and attaches it to a GitHub release.
