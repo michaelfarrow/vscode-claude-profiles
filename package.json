@@ -1,5 +1,5 @@
 {
-  "name": "claude-profile-dir",
+  "name": "vscode-claude-profiles",
   "displayName": "Claude Profile Config Dir",
   "description": "Set CLAUDE_CONFIG_DIR per VS Code profile",
   "publisher": "local",
