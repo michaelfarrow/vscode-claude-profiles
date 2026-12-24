@@ -16,5 +16,5 @@ each profile shows the expected account and session history.
 
 ## Release
 
-Bump `version` in `package.json`, commit, then push a matching tag such as
-`v0.0.2`. CI builds the `.vsix` and attaches it to a GitHub release.
+Bump `version` in `package.json` and push to `main`. If that version has no
+release yet, CI tags it, builds the `.vsix` and attaches it to a GitHub release.
